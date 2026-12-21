@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workflow-automation-engine"
+version = "1.0.0"
+description = "Define, validate, schedule, and run multi-step automation workflows (stdlib only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+workflow-engine = "workflow_engine.cli:main"
+
+[tool.setuptools]
+packages = ["workflow_engine"]

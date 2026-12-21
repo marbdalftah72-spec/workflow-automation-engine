@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+workflow_store.json
+example_workflow.json
+*.tmp
+.DS_Store
+.coverage
+htmlcov/
+.pytest_cache/
