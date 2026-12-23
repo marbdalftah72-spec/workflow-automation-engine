@@ -43,7 +43,7 @@ clean, dependency-free codebase you can read end to end.
 No installation or dependencies needed (Python 3.10+):
 
 ```bash
-cd project78-workflow-automation-engine
+cd workflow-automation-engine
 
 # generate, validate, plan, and run the example workflow
 python3 -m workflow_engine example example_workflow.json
@@ -179,4 +179,4 @@ Ammar, AI Engineer.
 
 ![Workflow Automation Engine repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=workflow-automation-engine&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
